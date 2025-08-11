@@ -1,8 +1,15 @@
 // src/App.jsx
+import './App.css';
+import Bookshelf from './components/Bookshelf/Bookshelf';
 
-const App = () => {
-  return <h1>Hello world!</h1>;
-};
+function App() {
+  return (
+    <div>
+      <h1>My Bookshelf</h1>
+      <Bookshelf />
+    </div>
+  );
+}
 
 export default App;
 
